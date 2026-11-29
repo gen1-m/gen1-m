@@ -14,8 +14,8 @@
 </div>
 
 ### 💫 About Me:
-I am Eugen, a computer science student at Constructor University (previously Jacobs University). I like to code a lot, and also play the guitar. 
-Feel free to look through my projects.
+I am Eugen, a CS graduate of Constructor University, and currently am working towards a M.Sc at University of Bonn. 
+Feel free to look through my projects!
 
 
 <!-- <img src="https://giffiles.alphacoders.com/124/124961.gif"> -->
@@ -48,12 +48,11 @@ Feel free to look through my projects.
 ![CMake](https://img.shields.io/badge/CMake-%23008FBA.svg?style=for-the-badge&logo=cmake&logoColor=white)
 
 ## 📊 GitHub Stats:
-![](https://github-readme-streak-stats.herokuapp.com/?user=gen1-m&theme=nightowl&hide_border=true)<br/>
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=gen1-m&limit=5&theme=radical&combine_all_yearly_contributions=true)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+</br>
+<p>
+  <img align="left" src="https://github-readme-streak-stats.herokuapp.com/?user=gen1-m&theme=nightowl&hide_border=true" />
+  <img align="right" src="https://github-readme-stats.vercel.app/api/top-langs?username=gen1-m&theme=nightowl&show_icons=true&locale=en&layout=compact" alt="gen1-m" />
+</p>
 
 
 
